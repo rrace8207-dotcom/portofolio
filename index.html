@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio User</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui"],
+            },
+            boxShadow: {
+              soft: "0 10px 30px rgba(0,0,0,0.08)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="min-h-screen font-sans text-slate-700 bg-[radial-gradient(circle_at_top,_#fff7fb_0%,_#f4fbff_45%,_#eef2ff_100%)]"
+  >
+    <main class="min-h-screen flex items-center justify-center p-4 sm:p-6">
+      <section
+        class="w-full max-w-4xl overflow-hidden rounded-2xl border border-white/70 bg-white/65 backdrop-blur-md shadow-soft"
+      >
+        <div class="relative">
+          <div
+            class="h-44 sm:h-56 bg-[linear-gradient(135deg,_#fde2e4_0%,_#e2f0cb_35%,_#bee1e6_70%,_#cddafd_100%)]"
+          ></div>
+          <div
+            class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(255,255,255,0.65),transparent_25%),radial-gradient(circle_at_80%_30%,rgba(255,255,255,0.45),transparent_20%)]"
+          ></div>
+          <div
+            class="absolute -bottom-12 left-1/2 -translate-x-1/2 sm:left-10 sm:translate-x-0"
+          >
+            <div
+              class="rounded-xl border-4 border-white bg-white p-1 shadow-soft"
+            >
+              <img
+                src="user.png"
+                alt="Foto User"
+                class="h-24 w-24 sm:h-28 sm:w-28 rounded-lg object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-16 sm:pt-14 px-5 sm:px-8 pb-8">
+          <div
+            class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4"
+          >
+            <div>
+              <p
+                class="inline-flex items-center gap-2 rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-xs font-medium text-pink-600"
+              >
+                <span class="h-2 w-2 rounded-full bg-pink-400"></span>
+                Portfolio Profile
+              </p>
+              <h1
+                class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-800"
+              >
+                JUWITA SARI ANGGRIANI
+              </h1>
+              <p
+                class="mt-2 max-w-2xl text-sm sm:text-base leading-relaxed text-slate-600"
+              >
+                Mahasiswa S1 Ilmu Komunikasi Universitas Terbuka yang mendalami
+                perencanaan program komunikasi, pengelolaan media digital, serta
+                strategi komunikasi krisis di era modern.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 sm:min-w-[280px]">
+              <div class="rounded-lg border border-white/80 bg-[#fdf7fb] p-4">
+                <div
+                  class="flex items-center gap-2 text-xs uppercase tracking-wider text-slate-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="h-4 w-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                  Nama
+                </div>
+                <p class="mt-2 text-sm font-semibold text-slate-800">
+                  JUWITA SARI ANGGRIANI
+                </p>
+              </div>
+              <div class="rounded-lg border border-white/80 bg-[#f6fbf7] p-4">
+                <div
+                  class="flex items-center gap-2 text-xs uppercase tracking-wider text-slate-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="h-4 w-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M7 4v16" />
+                    <path d="M3 9h18" />
+                  </svg>
+                  NIM
+                </div>
+                <p class="mt-2 text-sm font-semibold text-slate-800">
+                  054108577
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-2">
+            <article class="rounded-xl border border-white/80 bg-[#fffaf4] p-5">
+              <div class="flex items-center gap-2 text-slate-700">
+                <svg
+                  viewBox="0 0 24 24"
+                  class="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                <h2 class="font-semibold">User Detail</h2>
+              </div>
+
+              <div class="mt-4 space-y-3">
+                <div
+                  class="flex items-start gap-3 rounded-lg border border-orange-100 bg-white/75 p-3"
+                >
+                  <span
+                    class="mt-0.5 inline-flex h-8 w-8 items-center justify-center rounded-md bg-orange-100 text-orange-500"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-4 w-4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                      <circle cx="12" cy="7" r="4" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-xs uppercase tracking-wide text-slate-500">
+                      Nama
+                    </p>
+                    <p class="text-sm font-medium text-slate-800">
+                      JUWITA SARI ANGGRIANI
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex items-start gap-3 rounded-lg border border-emerald-100 bg-white/75 p-3"
+                >
+                  <span
+                    class="mt-0.5 inline-flex h-8 w-8 items-center justify-center rounded-md bg-emerald-100 text-emerald-500"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-4 w-4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M4 4h16v16H4z" />
+                      <path d="M8 4v16" />
+                      <path d="M4 9h16" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-xs uppercase tracking-wide text-slate-500">
+                      NIM
+                    </p>
+                    <p class="text-sm font-medium text-slate-800">054108577</p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex items-start gap-3 rounded-lg border border-pink-100 bg-white/75 p-3"
+                >
+                  <span
+                    class="mt-0.5 inline-flex h-8 w-8 items-center justify-center rounded-md bg-pink-100 text-pink-500"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-4 w-4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M12 3l2.6 5.3 5.9.9-4.3 4.2 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.2 5.9-.9z"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-xs uppercase tracking-wide text-slate-500">
+                      Deskripsi
+                    </p>
+                    <p class="text-sm font-medium text-slate-800">
+                      Mahasiswa Ilmu Komunikasi Universitas Terbuka dengan fokus
+                      pada komunikasi personal bermedia, komunikasi bisnis,
+                      serta penerapan etika dan bahasa Inggris profesional dalam
+                      industri media.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-xl border border-white/80 bg-[#f5f8ff] p-5">
+              <div class="flex items-center gap-2 text-slate-700">
+                <svg
+                  viewBox="0 0 24 24"
+                  class="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <h2 class="font-semibold">Lokasi</h2>
+              </div>
+
+              <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                <div
+                  class="rounded-lg border border-indigo-100 bg-white/80 p-4"
+                >
+                  <p class="text-xs uppercase tracking-wide text-slate-500">
+                    Kota
+                  </p>
+                  <p class="mt-2 text-sm font-semibold text-slate-800">
+                    Jakarta
+                  </p>
+                </div>
+                <div class="rounded-lg border border-sky-100 bg-white/80 p-4">
+                  <p class="text-xs uppercase tracking-wide text-slate-500">
+                    Negara
+                  </p>
+                  <p class="mt-2 text-sm font-semibold text-slate-800">
+                    Indonesia
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <footer
+            class="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-t border-white/80 pt-5 text-xs text-slate-500"
+          >
+            <p>© 2026 Portfolio User</p>
+            <div class="flex items-center gap-2">
+              <span class="inline-flex h-2 w-2 rounded-full bg-pink-300"></span>
+              <span
+                class="inline-flex h-2 w-2 rounded-full bg-emerald-300"
+              ></span>
+              <span class="inline-flex h-2 w-2 rounded-full bg-sky-300"></span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
